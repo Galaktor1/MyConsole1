@@ -52,7 +52,7 @@ namespace MyConsole
              }
            // пробный комментарий
            // второй комментарий
-           // одолел зараза
+
         static void WriteLine()
              {
                
